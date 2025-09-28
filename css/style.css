@@ -1,0 +1,173 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+nav {
+    height: 100px;
+    display: flex;
+    background-color: #ADD8E7;
+    justify-content: center;
+    align-items: center;
+}
+
+.boxed-nav {
+    display: flex;
+    width: 75%;
+}
+
+.logo-nav {
+    background-color: #DAA51E;
+    height: 50px;
+    width: 25%;
+    border: 2px dashed black;
+}
+
+.link-nav {
+    background-color: #DAA51E;
+    height: 50px;
+    width: 50%;
+    border: 2px dashed black;
+    text-align: center;
+}
+
+.login-nav {
+    background-color: #DAA51E;
+    height: 50px;
+    width: 25%;
+    border: 2px dashed black;
+    text-align: end;
+}
+
+.boxed-header {
+    background-color: #00018B;
+    height: 400px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.rose-square {
+    background-color: #EF82ED;
+    height: 75%;
+    width: 60%;
+    border: 2px dashed black;
+}
+
+.white-back {
+    display: flex;
+    background-color: white;
+    height: 400px;
+    justify-content: center;
+    align-items: center;
+}
+
+.blue-square {
+    background-color: #1E90FF;
+    height: 75%;
+    width: 50%;
+    border: 2px dashed black;
+}
+
+.light-rose-square {
+    background-color: #FFC0CA;
+    height: 75%;
+    width: 25%;
+    border: 2px dashed black;
+}
+
+.grey-back {
+    display: flex;
+    background-color: #D3D3D3;
+    height: 400px;
+    justify-content: center;
+    align-items: center;
+}
+
+.inv-blue-square {
+    background-color: #FFC0CA;
+    height: 75%;
+    width: 50%;
+    border: 2px dashed black;
+}
+
+.inv-light-rose-square {
+    background-color: #1E90FF;
+    height: 75%;
+    width: 25%;
+    border: 2px dashed black;
+}
+
+.long-grey-back {
+    display: flex;
+    background-color: #D3D3D3;
+    height: 600px;
+    justify-content: center;
+    align-items: center;
+}
+
+.green-square {
+    background-color: #218B21;
+    height: 75%;
+    width: 75%;
+    border: 2px dashed black;
+}
+
+.black-back {
+    display: flex;
+    background-color: #23272A;
+    height: 400px;
+    justify-content: center;
+    align-items: center;
+}
+
+.red-square {
+    background-color: #F08180;
+    height: 75%;
+    width: 20%;
+    border: 2px dashed black;
+}
+
+.aqua-square {
+    background-color: #20B3AA;
+    height: 75%;
+    width: 13.75%;
+    border: 2px dashed white;
+}
+
+hr {
+    color: white;
+}
+
+.short-black-back {
+    display: flex;
+    background-color: #23272A;
+    height: 75px;
+    justify-content: center;
+    align-items: flex-end;
+}
+
+.light-aqua {
+    background-color: #7FFFD4;
+    height: 75%;
+    width: 75%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.logo-square {
+    background-color: #FEB6C0;
+    height: 50%;
+    width: 10%;
+    border: 2px dashed black;
+    text-align: center;
+}
+
+button {
+    background-color: #FEB6C0;
+    height: 50%;
+    width: 10%;
+    border: 2px dashed black;
+}
